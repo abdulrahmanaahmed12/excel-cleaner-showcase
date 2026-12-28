@@ -14,6 +14,7 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - Repeated rows are removed only if you choose
 - Merge files and compare two versions
 - Download a clean copy and a change report
+- An Excel file keeps its colours, number formats, formulas, merged cells and hidden sheets
 - Works on laptop and phone
 
 ## How it works
@@ -52,4 +53,4 @@ flowchart LR
 - read-excel-file and write-excel-file
 
 > [!NOTE]
-> All people and records shown are made up. The clean copy holds values only: colours, number formats, formulas and merged cells are not carried over.
+> All people and records shown are made up. 
