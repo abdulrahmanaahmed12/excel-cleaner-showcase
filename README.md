@@ -14,7 +14,8 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - Repeated rows are removed only if you choose
 - Merge files and compare two versions
 - Download a clean copy and a change report
-- An Excel file keeps its colours, number formats, formulas, merged cells and hidden sheets
+- An xlsx file keeps its colours, number formats, formulas, merged cells and hidden sheets
+- Old xls files open too (without their colours and fonts)
 - Works on laptop and phone
 
 ## How it works
