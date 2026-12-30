@@ -4,6 +4,8 @@
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Web Workers](https://img.shields.io/badge/Web%20Workers-555555?style=flat-square&logo=javascript&logoColor=white)
 
+**Live:** https://murattab.abdulrahmanbh.com
+
 ## Overview
 
 A web app that unifies names, dates, phone numbers and digits, finds repeated rows, and merges or compares files. The file is processed on your device and is never uploaded.
@@ -17,6 +19,7 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - An xlsx file keeps its colours, number formats, formulas, merged cells and hidden sheets
 - Old xls files open too (without their colours and fonts)
 - Works on laptop and phone
+- A report button for visitors, with an optional note and photo
 
 ## How it works
 
