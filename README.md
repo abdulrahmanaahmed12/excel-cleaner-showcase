@@ -19,6 +19,10 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - An xlsx file keeps its colours, number formats, formulas, merged cells and hidden sheets
 - Old xls files open too (without their colours and fonts)
 - Works on laptop and phone
+- Split a sheet into one file per branch, or make a phone contacts file from it
+- Open a WhatsApp message with each person's name (you press send)
+- Wrong IBANs are flagged
+- Works without a connection after the first visit
 - A report button for visitors, with an optional note and photo
 
 ## How it works
@@ -46,6 +50,10 @@ flowchart LR
 <tr>
 <td width="50%" align="center"><img src="images/murattab5.jpg" alt="Compare two files"><br><sub>Compare two files</sub></td>
 <td width="50%" align="center"><img src="images/murattab6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/murattab7.jpg" alt="Download and more tools"><br><sub>Download and more tools</sub></td>
+<td width="50%" align="center"><img src="images/murattab8.jpg" alt="WhatsApp messages"><br><sub>WhatsApp messages</sub></td>
 </tr>
 </table>
 
