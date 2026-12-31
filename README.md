@@ -24,6 +24,7 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - Open a WhatsApp message with each person's name (you press send)
 - Bring columns from another file by a shared column, and total by group
 - Wrong IBANs are flagged
+- Empty rows can be removed, and non-numbers in amount columns are flagged
 - Works without a connection after the first visit
 - A report button for visitors, with an optional note and photo
 
