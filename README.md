@@ -21,6 +21,7 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - Works on laptop and phone
 - Split a sheet into one file per branch, or make a phone contacts file from it
 - Open a WhatsApp message with each person's name (you press send)
+- Bring columns from another file by a shared column, and total by group
 - Wrong IBANs are flagged
 - Works without a connection after the first visit
 - A report button for visitors, with an optional note and photo
