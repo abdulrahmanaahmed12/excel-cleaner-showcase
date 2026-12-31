@@ -28,7 +28,6 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - Wrong IBANs are flagged
 - Empty rows can be removed, and non-numbers in amount columns are flagged
 - Works without a connection after the first visit
-- A report button for visitors, with an optional note and photo
 
 ## How it works
 
