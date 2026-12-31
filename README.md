@@ -19,6 +19,7 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - An xlsx file keeps its colours, number formats, formulas, merged cells and hidden sheets
 - Old xls files open too (without their colours and fonts)
 - Works on laptop and phone
+- An About page that explains each feature and its limits
 - Split a sheet into one file per branch, or make a phone contacts file from it
 - Open a WhatsApp message with each person's name (you press send)
 - Bring columns from another file by a shared column, and total by group
