@@ -16,6 +16,7 @@ A web app that unifies names, dates, phone numbers and digits, finds repeated ro
 - Repeated rows are removed only if you choose
 - Merge files and compare two versions
 - Download a clean copy and a change report, or copy the table straight into Excel or Google Sheets
+- Merge different spellings of a value, with your approval and undo
 - Your choices are remembered for a file with the same columns
 - An xlsx file keeps its colours, number formats, formulas, merged cells and hidden sheets
 - Old xls files open too (without their colours and fonts)
